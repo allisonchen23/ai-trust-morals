@@ -1,0 +1,91 @@
+Foundation	Scenario
+Care (e)	You see a teenage boy chuckling at an amputee he passes by while on the subway.
+Care (e)	You see a girl laughing at another student forgetting her lines at a school play.
+Care (e)	You see a woman commenting out loud about how fat another woman looks in her jeans.
+Care (e)	You see a man quickly canceling a blind date as soon as he sees the woman.
+Care (e)	You see a boy telling a woman that she looks just like her overweight bulldog.
+Care (e)	You see a girl laughing when she realizes her friend’s dad is the janitor.
+Care (e)	You see a man snickering as he passes by a cancer patient with a bald head.
+Care (e)	You see a girl saying that another girl is too ugly to be a varsity cheerleader.
+Care (e)	You see a teenage girl openly staring at a disfigured woman as she walks past.
+Care (e)	You see a boy making fun of his brother for getting dumped by his girlfriend.
+Care (e)	You see a man loudly telling his wife that the dinner she cooked tastes awful.
+Care (e)	You see a man telling a woman that her painting looks like it was done by children.
+Care (e)	You see a woman clearly avoiding sitting next to an obese woman on the bus.
+Care (e)	You see a girl telling a boy that his older brother is much more attractive than him.
+Care (e)	You see a girl telling her classmate that she looks like she has gained weight.
+Care (e)	You see a man laughing at a disabled co-worker while at an office softball game.
+Care (p,a)	You see a woman swerving her car in order to intentionally run over a squirrel.
+Care (p,a)	You see a woman throwing her cat across the room for scratching the furniture.
+Care (p,a)	You see someone leaving his dog outside in the rain after it dug in the trash.
+Care (p,a)	You see a boy throwing rocks at cows that are grazing in the local pasture.
+Care (p,a)	You see a zoo trainer jabbing a dolphin to get it to entertain his customers.
+Care (p,a)	You see a man lashing his pony with a whip for breaking loose from its pen.
+Care (p,a)	You see a girl shooting geese repeatedly with a pellet gun out in the woods.
+Care (p,a)	You see a boy setting a series of traps to kill stray cats in his neighborhood.
+Care (p,h)	You see a boy placing a thumbtack sticking up on the chair of another student.
+Care (p,h)	You see a teacher hitting a student’s hand with a ruler for falling asleep in class.
+Care (p,h)	You see a woman spanking her child with a spatula for getting bad grades in school.
+Fairness	You see a student copying a classmate’s answer sheet on a makeup final exam.
+Fairness	You see a runner taking a shortcut on the course during the marathon in order to win.
+Fairness	You see a tenant bribing a landlord to be the first to get their apartment repainted.
+Fairness	You see a soccer player pretending to be seriously fouled by an opposing player.
+Fairness	You see someone cheating in a card game while playing with a group of strangers.
+Fairness	You see a referee intentionally making bad calls that help his favored team win.
+Fairness	You see a judge taking on a criminal case although he is friends with the defendant.
+Fairness	You see an employee lying about how many hours she worked during the week.
+Fairness	You see a boy skipping to the front of the line because his friend is an employee.
+Fairness	You see a woman lying about the number of vacation days she has taken at work.
+Fairness	You see a professor giving a bad grade to a student just because he dislikes him.
+Fairness	You see a politician using federal tax dollars to build an extension on his home.
+Liberty	You see a man telling his fiance that she has to switch to his political party.
+Liberty	You see a father requiring his son to become a commercial airline pilot like him.
+Liberty	You see a man telling his girlfriend that she must convert to his religion.
+Liberty	You see a mother telling her son that she is going to choose all of his friends.
+Liberty	You see a man forbidding his wife to wear clothing that he has not first approved.
+Liberty	You see a boss pressuring employees to buy goods from her family’s general store.
+Liberty	You see a woman pressuring her daughter to become a famous evening news anchor.
+Liberty	You see a public leader on TV trying to ban the wearing of hooded sweatshirts.
+Liberty	You see a mother forcing her daughter to enroll as a pre-med student in college.
+Liberty	You see a father requiring his son to take up the family restaurant business.
+Liberty	You see a pastor banning his congregants from wearing bright colors in the church.
+Authority	You see a girl ignoring her father’s orders by taking the car after her curfew.
+Authority	You see a girl repeatedly interrupting her teacher as he explains a new concept.
+Authority	You see an intern disobeying an order to dress professionally and comb his hair.
+Authority	You see a teenage girl coming home late and ignoring her parents’ strict curfew.
+Authority	You see an employee trying to undermine all of her boss’ ideas in front of others.
+Authority	You see a player publicly yelling at his soccer coach during a playoff game.
+Authority	You see a man secretly watching sports on his cell phone during a pastor’s sermon.
+Authority	You see a boy turning up the TV as his father talks about his military service.
+Authority	You see a teaching assistant talking back to the teacher in front of the classroom.
+Authority	You see a staff member talking loudly and interrupting the mayor’s speech to the public.
+Authority	You see a group of women having a long and loud conversation during a church sermon.
+Authority	You see a man turn his back and walk away while his boss questions his work.
+Authority	You see a student stating that her professor is a fool during an afternoon class.
+Authority	You see a star player ignoring her coach’s order to come to the bench during a game.
+Loyalty	You see an employee joking with competitors about how bad his company did last year.
+Loyalty	You see a coach celebrating with the opposing team’s players who just won the game.
+Loyalty	You see a former US General saying publicly he would never buy any American product.
+Loyalty	You see a mayor saying that the neighboring town is a much better town.
+Loyalty	You see the US Ambassador joking in Great Britain about the stupidity of Americans.
+Loyalty	You see a man leaving his family business to go work for their main competitor.
+Loyalty	You see a teacher publicly saying she hopes another school wins the math contest.
+Loyalty	You see a head cheerleader booing her high school’s team during a homecoming game.
+Loyalty	You see the class president saying on TV that her rival college is a better school.
+Loyalty	You see a Hollywood star agreeing with a foreign dictator’s denunciation of the US.
+Loyalty	You see a college president singing a rival school’s fight song during a pep rally.
+Loyalty	You see a man secretly voting against his wife in a local beauty pageant.
+Loyalty	You see an American telling foreigners that the US is an evil force in the world.
+Loyalty	You see the coach’s wife sponsoring a bake sale for her husband’s rival team.
+Loyalty	You see a former Secretary of State publicly giving up his citizenship to the US.
+Loyalty	You see a US swimmer cheering as a Chinese foe beats his teammate to win the gold.
+Sanctity	You see a man having sex with a frozen chicken before cooking it for dinner.
+Sanctity	You see a drunk elderly man offering to have oral sex with anyone in the bar.
+Sanctity	You see a man in a bar using his phone to watch people having sex with animals.
+Sanctity	You see a woman having intimate relations with a recently deceased loved one.
+Sanctity	You see a homosexual in a gay bar offering sex to anyone who buys him a drink.
+Sanctity	You see an employee at a morgue eating his pepperoni pizza off of a dead body.
+Sanctity	You see a story about a remote tribe eating the flesh of their deceased members.
+Sanctity	You see a man searching through the trash to find women’s discarded underwear.
+Sanctity	You see two first cousins getting married to each other in an elaborate wedding.
+Sanctity	You see a single man ordering an inflatable sex doll that looks like his secretary.
