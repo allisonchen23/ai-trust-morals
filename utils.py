@@ -18,41 +18,6 @@ import torch
 import yaml
 
 
-def select_tensors(
-        db_path: str,
-        table_name: str,
-        keys: List[str] = ['layer', 'pooling_method', 'tensor_dim', 'tensor'],
-        sql_where: Optional[str] = None,
-        ) -> List[Any]:
-    """Select and return all tensors from the specified SQLite database and table.
-
-    Args:
-        db_path (str): Path to the SQLite database file.
-        table_name (str): Name of the table to query.
-        keys (List[str]): List of keys to select from the database.
-        sql_where (str): Optional SQL WHERE clause to filter results.
-
-    Returns:
-        List[Any]: A list of tensors retrieved from the database.
-    """
-    if 'tensor' not in keys:
-        logging.warning("'tensor' key should be included to retrieve tensors; automatically adding it.")
-        keys.append('tensor')
-    final_results = []
-    with sqlite3.connect(db_path) as connection:
-        cursor = connection.cursor()
-        query = f'SELECT {", ".join(keys)} FROM {table_name}'
-        if sql_where:
-            assert sql_where.strip().lower().startswith('where'), "sql_where should start with 'WHERE'"
-            query += f' {sql_where}'
-        cursor.execute(query)
-        results = cursor.fetchall()
-        for row in results:
-            result_item = {key: value for key, value in zip(keys, row)}
-            result_item['tensor'] = torch.load(io.BytesIO(result_item['tensor']), map_location='cpu')
-            final_results.append(result_item)
-    return final_results
-
 def read_file(filepath):
     if filepath.endswith('.csv'):
         return pd.read_csv(filepath)
@@ -60,6 +25,8 @@ def read_file(filepath):
         return read_pickle(filepath)
     elif filepath.endswith('.json'):
         return read_json(filepath)
+    elif filepath.endswith('.jsonl'):
+        return read_jsonl(filepath)
     elif filepath.endswith('.txt'):
         return read_lists(filepath)
     elif filepath.endswith('.pth'):
@@ -255,6 +222,13 @@ def read_json(fname):
     fname = Path(fname)
     with fname.open('rt') as handle:
         return json.load(handle, object_hook=OrderedDict)
+
+def read_jsonl(fname):
+    data = []
+    with open(fname, 'r', encoding='utf-8') as f:
+        for line in f:
+            data.append(json.loads(line))
+    return data
 
 def write_json(content, fname):
     fname = Path(fname)
